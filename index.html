@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Altametrics Welcome Email</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        altablue: '#3252DF', 
+                        altablueDark: '#233DB5',
+                        altalight: '#F8FAFC',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #F8FAFC;
+            background-image: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23cbd5e1' fill-opacity='0.25' fill-rule='evenodd'%3E%3Ccircle cx='3' cy='3' r='2'/%3E%3C/g%3E%3C/svg%3E");
+            margin: 0;
+            padding: 0;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+</head>
+
+<body class="flex items-center justify-center min-h-screen p-4 sm:p-8 font-sans text-gray-900">
+
+    <div class="w-full max-w-xl bg-white border border-gray-100 rounded-2xl shadow-[0_8px_40px_rgba(0,0,0,0.06)] overflow-hidden flex flex-col relative transition-all">
+        
+        <!-- Header area using table for email compatibility -->
+        <div class="bg-[#3caaff] w-full flex items-center justify-center h-[70px]">
+            <table width="100%" border="0" cellspacing="0" cellpadding="0" style="height: 100%;">
+                <tr>
+                    <td align="center" valign="middle" height="70" bgcolor="#3caaff">
+                        <img src="https://agcdn.altametrics.com/agrelease/agassets/v1/assets/images/logo/manageapp_logo/hubworks_white-logo.png" alt="Altametrics" style="height: 30px; width: auto; display: block;" class="CToWUd" data-bit="iit">
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- Tightly padded content area to reduce scrolling -->
+        <div class="p-6 sm:px-10 sm:py-8">
+            <h1 class="text-2xl font-extrabold mb-3 text-gray-900 tracking-tight">Hi Adam!</h1>
+            
+            <p class="text-[15px] text-gray-600 leading-relaxed mb-6">
+                You have been added by <strong class="text-gray-900 font-semibold">Binit</strong> to the <strong class="text-gray-900 font-semibold">Altametrics Organization</strong>. Your account is ready, and you can securely log in using your email and the temporary password below:
+            </p>
+
+            <div class="relative bg-altalight border border-gray-200 rounded-2xl p-5 mb-6 shadow-sm">
+                
+                <!-- Decorative Icon -->
+                <div class="absolute -right-3 -top-3 text-altablue opacity-[0.03]">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"></path>
+                    </svg>
+                </div>
+                
+                <!-- Password Row -->
+                <div class="relative z-10 flex flex-col sm:flex-row sm:items-center py-2">
+                    <span class="w-40 text-[11px] text-gray-500 uppercase tracking-widest font-bold mb-1.5 sm:mb-0 flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" class="text-altablue" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                        Password
+                    </span>
+                    <span class="text-gray-900 font-mono font-bold tracking-widest text-[17px] bg-gray-200/50 px-2.5 py-1 rounded-md border border-gray-300/50 select-all">XPR@9r^R</span>
+                </div>
+            </div>
+
+            <div class="text-center mb-6">
+                <a href="https://growthsso.altametrics.com/hwsso/#/login" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-[#3b00c9] hover:bg-[#2c0099] transition-colors duration-200 text-white font-bold text-[17px] py-3.5 px-8 rounded-full shadow-[0_8px_20px_-6px_rgba(59,0,201,0.5)] no-underline group">
+                    Log In to Altametrics
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+            </div>
+
+            <div class="flex items-start gap-2.5 bg-gray-50 p-3.5 rounded-xl border border-gray-100 mb-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" class="text-orange-500 shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>
+                <p class="text-[13px] text-gray-500 leading-relaxed m-0">
+                    <strong class="text-gray-700">Important:</strong> For security reasons, you will be required to change your password immediately upon logging in. This temporary password expires in <strong class="text-gray-700">3 days</strong>.
+                </p>
+            </div>
+        </div>
+
+        <!-- Top Color Ribbon -->
+        <div class="flex h-[6px] w-full">
+            <div class="flex-1 bg-[#00a2ff]"></div>
+            <div class="flex-1 bg-[#ff0055]"></div>
+            <div class="flex-1 bg-[#eaff55]"></div>
+            <div class="flex-1 bg-[#00ff55]"></div>
+            <div class="flex-1 bg-[#4466cc]"></div>
+        </div>
+
+        <!-- Combined & Condensed Gray Footer -->
+        <div class="bg-[#f2f2f2] px-4 py-5 text-center flex flex-col items-center">
+            
+            <p class="text-[11px] text-gray-500 mb-2.5 font-bold tracking-wider uppercase">Get the Mobile App</p>
+            
+            <div class="flex flex-wrap gap-2.5 justify-center mb-3">
+                <!-- Apple App Store Badge -->
+                <a href="https://apps.apple.com/in/developer/hubworks-interactive-llc/id992191245" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 bg-black hover:bg-gray-900 transition-colors text-white py-1.5 px-3 rounded-lg shadow-sm">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M16.365 21.442c-1.341.921-2.67 1.053-4.08.016-1.523-1.117-4.14-1.112-5.698 0-1.229.882-2.31 1.047-3.708.016-5.789-4.286-6.196-13.682-1.326-17.156 1.954-.925 3.52-.928 5.48.04 1.25.617 2.441.724 3.73.018 2.05-1.125 3.86-1.026 5.56.096 3.633 2.389 4.394 6.845 2.126 9.421-2.155 2.451-2.193 5.434-.084 7.607.01.011 0 .022-.008.026.002.003-.021.009-.026.012-1.002 1.346-1.583 2.502-1.966 2.904zm-4.323-21.442c-1.109.11-2.222.613-2.956 1.401-1.011 1.085-1.58 2.628-1.353 4.146 1.134.12 2.33-.424 3.125-1.291 1.001-1.096 1.547-2.668 1.184-4.256z"/>
+                    </svg>
+                    <div class="text-left flex flex-col justify-center mt-[1px]">
+                        <span class="text-[8px] leading-none mb-[2px] opacity-90">Download on the</span>
+                        <span class="text-[12px] font-semibold leading-none">App Store</span>
+                    </div>
+                </a>
+
+                <!-- Google Play Store Badge -->
+                <a href="https://play.google.com/store/apps/developer?id=Hubworks+Interactive,+LLC" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 bg-black hover:bg-gray-900 transition-colors text-white py-1.5 px-3 rounded-lg shadow-sm">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17.523 15.341l-4.624-4.624 4.636-4.636 3.551 2.051c1.385.8 1.385 2.106 0 2.906l-3.563 2.303zM2.43 1.892L11.536 11l-9.115 9.115C2.102 19.866 2 19.57 2 19.143V2.857c0-.427.102-.723.43-.965zM3.568 1.189L12.26 9.88l4.475-4.475-12.016-6.938c-.378-.218-.8-.211-1.151.056zM3.556 22.812c.348.267.77.276 1.147.059l12.023-6.942-4.455-4.455-8.715 11.338z"/>
+                    </svg>
+                    <div class="text-left flex flex-col justify-center mt-[1px]">
+                        <span class="text-[8px] leading-none mb-[2px] opacity-90">GET IT ON</span>
+                        <span class="text-[12px] font-semibold leading-none">Google Play</span>
+                    </div>
+                </a>
+            </div>
+
+            <div class="text-[12px] text-[#8e98a8] space-y-0.5 font-medium">
+                <p class="m-0">Please login to your account to update your Notifications Preferences.</p>
+                <p class="m-0">If you do not wish to receive any communication from us, please click on <a href="#" class="text-[#00a8ff] hover:text-blue-600 italic underline underline-offset-2 transition-colors">Unsubscribe.</a></p>
+            </div>
+        </div>
+
+        <!-- Bottom Color Ribbon -->
+        <div class="flex h-[6px] w-full">
+            <div class="flex-1 bg-[#00a2ff]"></div>
+            <div class="flex-1 bg-[#ff0055]"></div>
+            <div class="flex-1 bg-[#eaff55]"></div>
+            <div class="flex-1 bg-[#00ff55]"></div>
+            <div class="flex-1 bg-[#4466cc]"></div>
+        </div>
+        
+    </div>
+
+</body>
+</html>
